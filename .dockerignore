@@ -1,0 +1,8 @@
+.*
+*.pem
+*.key
+**/node_modules
+**/dist
+**/__pycache__
+data
+docs/screenshots

@@ -1,0 +1,15 @@
+.*
+!.github
+!.prettierrc.json
+node_modules
+dist
+package-lock.json
+requirements*.lock
+__pycache__
+data
+
+**/.env
+**/.env.*
+**/*.pem
+**/*.key
+config/environment.example

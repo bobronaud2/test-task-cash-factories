@@ -1,0 +1,33 @@
+:root {
+  --paper: #f6f5f1;
+  --ink: #292e28;
+  --muted: #656a60;
+  --line: #dedfd5;
+  --font: 'Segoe UI', 'Helvetica Neue', Arial, sans-serif;
+}
+
+.theme-calendar {
+  --surface: #e9f0e5;
+  --border: #cfdcc7;
+  --accent: #50694b;
+}
+.theme-quizzes {
+  --surface: #ede7f2;
+  --border: #d9cfe3;
+  --accent: #755c86;
+}
+.theme-companion {
+  --surface: #f7e9df;
+  --border: #e8d1c1;
+  --accent: #94644d;
+}
+.theme-animals {
+  --surface: #f3edda;
+  --border: #e1d7b6;
+  --accent: #7e6b35;
+}
+.theme-retail {
+  --surface: #e5eef2;
+  --border: #cadbe3;
+  --accent: #526e7f;
+}

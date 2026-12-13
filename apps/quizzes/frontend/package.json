@@ -1,0 +1,16 @@
+{
+  "name": "@portfolio/quizzes",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "exports": {
+    ".": "./src/App.tsx"
+  },
+  "dependencies": {
+    "@portfolio/ui": "*"
+  },
+  "peerDependencies": {
+    "react": "^19.0.0",
+    "react-router-dom": "^7.0.0"
+  }
+}
