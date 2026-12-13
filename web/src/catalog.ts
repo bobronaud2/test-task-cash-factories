@@ -3,6 +3,7 @@ import { lazy } from 'react';
 export const applications = [
   {
     slug: 'calendar',
+    status: 'ready',
     number: '01',
     category: 'РИТМ ЖИЗНИ',
     title: 'Личный календарь\nи новости',
@@ -13,6 +14,7 @@ export const applications = [
   },
   {
     slug: 'quizzes',
+    status: 'ready',
     number: '02',
     category: 'ЛЮБОПЫТСТВО В ДЕЛЕ',
     title: 'Фабрика\nопросников',
@@ -23,6 +25,7 @@ export const applications = [
   },
   {
     slug: 'companion',
+    status: 'ready',
     number: '03',
     category: 'СВЯЗЬ И ИСТОРИИ',
     title: 'Живой\nсобеседник',
@@ -33,6 +36,7 @@ export const applications = [
   },
   {
     slug: 'animals',
+    status: 'ready',
     number: '04',
     category: 'ПО ТУ СТОРОНУ СЛОВ',
     title: 'Переводчик\nживотных',
@@ -43,6 +47,7 @@ export const applications = [
   },
   {
     slug: 'retail',
+    status: 'ready',
     number: '05',
     category: 'ПРЕДПРИНИМАТЕЛЬСТВО',
     title: 'От ларька\nдо торговой сети',

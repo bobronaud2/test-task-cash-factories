@@ -1,0 +1,26 @@
+[
+  {
+    "id": "example-439caa9b02ea295684d2eb34",
+    "title": "В Санкт-Петербурге сорвался аукцион на совочек и щетку",
+    "url": "https://lenta.ru/news/2026/12/13/v-sankt-peterburge-sorvalsya-auktsion-na-sovochek-i-schetku/",
+    "description": "",
+    "published_at": "2026-12-13T14:22:34+00:00",
+    "mode": "examples"
+  },
+  {
+    "id": "example-a2256bc991c3a0605e6ad8f0",
+    "title": "Российские ученые из Сколково случайно открыли технологию заморозки донорских органов",
+    "url": "https://lenta.ru/news/2026/12/13/rossiyskie-uchenye-iz-skolkovo-sluchayno-otkryli-tehnologiyu-zamorozki-donorskih-organov/",
+    "description": "",
+    "published_at": "2026-12-13T12:25:00+00:00",
+    "mode": "examples"
+  },
+  {
+    "id": "example-dc192c584c5be539333d2917",
+    "title": "Степанова выиграла седьмую гонку подряд на Кубке России",
+    "url": "https://lenta.ru/news/2026/12/13/stepanova-vyigrala-sedmuyu-gonku-podryad-na-kubke-rossii/",
+    "description": "",
+    "published_at": "2026-12-13T10:03:45+00:00",
+    "mode": "examples"
+  }
+]

@@ -79,7 +79,7 @@ function Home() {
                 <span className="card-number">{app.number}</span>
                 <span className="status-label">
                   <span className="status-dot" />
-                  Каркас
+                  {app.status === 'ready' ? 'Готово' : 'Каркас'}
                 </span>
               </div>
               <div className="card-illustration">
@@ -116,8 +116,9 @@ function Home() {
         <div>
           <h2 id="about-title">Разные идеи. Общий подход.</h2>
           <p>
-            Пять самостоятельных приложений в одной коллекции. Сейчас здесь
-            заложена основа — дальше каждое обретёт свои возможности и характер.
+            Пять самостоятельных приложений в одной коллекции. Личный календарь
+            и фабрика опросников уже работают; остальные постепенно обретают
+            свои возможности и характер.
           </p>
         </div>
         <span className="note-tag">Всё начинается с идеи</span>

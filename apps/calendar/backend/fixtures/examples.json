@@ -1,0 +1,74 @@
+[
+  {
+    "id": "example-f22489ca598c0c9a73111a5a",
+    "source": "lenta",
+    "title": "Как хранить блюда к новогоднему столу",
+    "url": "https://lenta.ru/news/2026/12/13/rossiyanam-dali-rekomendatsii-po-bezopasnomu-hraneniyu-novogodnih-blyud/",
+    "topic": "lifestyle",
+    "published_at": "2026-12-13T13:56:00+00:00",
+    "mode": "examples"
+  },
+  {
+    "id": "example-c1d6fddc954516cbdef3e94f",
+    "source": "lenta",
+    "title": "Сообщили, как долго Еврохоккейтур будет проходить без российской сборной",
+    "url": "https://lenta.ru/news/2026/12/13/nazvan-srok-provedeniya-evrohokkeytura-bez-sbornoy-rossii/",
+    "topic": "sport",
+    "published_at": "2026-12-13T13:30:00+00:00",
+    "mode": "examples"
+  },
+  {
+    "id": "example-621882d93c0f66380d4c811b",
+    "source": "lenta",
+    "title": "Зимний Бали: впечатления российской путешественницы",
+    "url": "https://lenta.ru/news/2026/12/13/rossiyanka-raskryla-minusy-otdyha-na-bali-zimoy/",
+    "topic": "travel",
+    "published_at": "2026-12-13T09:30:00+00:00",
+    "mode": "examples"
+  },
+  {
+    "id": "example-cf6f6d27a20a4b15235b998e",
+    "source": "lenta",
+    "title": "Особенности зимних рынков, на которые обратили внимание",
+    "url": "https://lenta.ru/news/2026/12/13/raskryta-lovushka-zimnih-rynkov/",
+    "topic": "economy",
+    "published_at": "2026-12-13T07:20:33+00:00",
+    "mode": "examples"
+  },
+  {
+    "id": "example-3993d2251d013df1ed0a614e",
+    "source": "lenta",
+    "title": "Певица Долина взялась за новую книгу",
+    "url": "https://lenta.ru/news/2026/12/13/dolina-nachala-pisat-avtobiografiyu/",
+    "topic": "culture",
+    "published_at": "2026-12-13T03:09:00+00:00",
+    "mode": "examples"
+  },
+  {
+    "id": "example-f24d3a3753cbfe793d0ba23f",
+    "source": "nplus1",
+    "title": "Как молодые шимпанзе учатся уходу за шерстью у сородичей",
+    "url": "https://nplus1.ru/news/2026/12/11/acquiring-social-competence",
+    "topic": "science",
+    "published_at": "2026-12-11T14:05:00+00:00",
+    "mode": "examples"
+  },
+  {
+    "id": "example-c19468d5d3e615250b02813d",
+    "source": "nplus1",
+    "title": "В римских термах нашли мозаику со сборщиками винограда",
+    "url": "https://nplus1.ru/news/2026/12/11/roman-mosaic-in-murgi",
+    "topic": "science",
+    "published_at": "2026-12-11T11:11:00+00:00",
+    "mode": "examples"
+  },
+  {
+    "id": "example-2dc8aa94a4c83d0906a70467",
+    "source": "nplus1",
+    "title": "После перезагрузки «Вояджер-1» снова передаёт радиосигналы",
+    "url": "https://nplus1.ru/news/2026/12/11/voyager-1-alive-again",
+    "topic": "science",
+    "published_at": "2026-12-11T10:17:00+00:00",
+    "mode": "examples"
+  }
+]

@@ -19,7 +19,7 @@ class ApiTests(unittest.IsolatedAsyncioTestCase):
     async def test_application_health(self):
         response = await self.client.get("/api/health")
         self.assertEqual(response.status_code, 200)
-        self.assertEqual(response.json(), {"status": "ok", "stage": "scaffold"})
+        self.assertEqual(response.json(), {"status": "ok", "stage": "ready"})
 
     async def test_modules_have_independent_routes(self):
         for slug in ("calendar", "quizzes", "companion", "animals", "retail"):
@@ -27,16 +27,17 @@ class ApiTests(unittest.IsolatedAsyncioTestCase):
                 response = await self.client.get(f"/api/{slug}/health")
                 self.assertEqual(response.status_code, 200)
                 self.assertEqual(response.json()["app"], slug)
-                self.assertEqual(response.json()["stage"], "scaffold")
+                self.assertEqual(response.json()["stage"], "ready")
 
     async def test_unknown_api_is_not_a_frontend_page(self):
         response = await self.client.get("/api/missing")
         self.assertEqual(response.status_code, 404)
         self.assertEqual(response.headers["content-type"], "application/json")
 
-    async def test_business_routes_are_not_implemented(self):
+    async def test_unknown_business_route_is_not_implemented(self):
         self.assertEqual(
-            (await self.client.post("/api/retail/sales", json={})).status_code, 404
+            (await self.client.post("/api/retail/not-a-route", json={})).status_code,
+            404,
         )
 
     def test_settings_validate_port(self):

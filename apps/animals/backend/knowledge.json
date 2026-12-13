@@ -1,0 +1,435 @@
+{
+  "version": "2026-12-13.1",
+  "checked_at": "2026-12-13",
+  "sources": [
+    {
+      "id": "cats-protection",
+      "publisher": "Cats Protection",
+      "title": "Cat body language",
+      "url": "https://www.cats.org.uk/help-and-advice/cat-behaviour/cat-body-language",
+      "type": "Практическое руководство",
+      "summary": "Положение тела, ушей и хвоста рассматривают вместе. Мурлыканье бывает и при дискомфорте; само по себе оно не доказывает благополучие.",
+      "checked_at": "2026-12-13"
+    },
+    {
+      "id": "pdsa-cat",
+      "publisher": "PDSA",
+      "title": "Cat body language",
+      "url": "https://www.pdsa.org.uk/pet-help-and-advice/looking-after-your-pet/kittens-cats/cat-body-language",
+      "type": "Ветеринарное просвещение",
+      "summary": "Расслабленная поза помогает отличать спокойное состояние; прижатые уши и напряжение требуют учитывать возможный дискомфорт.",
+      "checked_at": "2026-12-13"
+    },
+    {
+      "id": "dogs-trust",
+      "publisher": "Dogs Trust",
+      "title": "How to understand your dog’s body language",
+      "url": "https://www.dogstrust.org.uk/dog-advice/understanding-your-dog/body-language",
+      "type": "Руководство команды по поведению",
+      "summary": "Важна вся поза. Виляние хвостом неоднозначно; облизывание губ и зевки оценивают с учётом ситуации.",
+      "checked_at": "2026-12-13"
+    },
+    {
+      "id": "battersea-dog",
+      "publisher": "Battersea",
+      "title": "Understanding your dog’s body language",
+      "url": "https://www.battersea.org.uk/pet-advice/dog-advice/understanding-your-dogs-body-language",
+      "type": "Практическое руководство",
+      "summary": "Игровой поклон и свободные движения могут сопровождать игру; жёсткость тела меняет трактовку сигнала.",
+      "checked_at": "2026-12-13"
+    },
+    {
+      "id": "rspca-rabbit",
+      "publisher": "RSPCA",
+      "title": "Natural behaviours of pet rabbits",
+      "url": "https://www.rspca.org.uk/en/adviceandwelfare/pets/rabbits/behaviour",
+      "type": "Руководство по благополучию",
+      "summary": "Прыжки с поворотом характерны для положительного состояния. Топот может сопровождать и тревогу, и фрустрацию. Поза ушей у вислоухих читается иначе.",
+      "checked_at": "2026-12-13"
+    },
+    {
+      "id": "pdsa-rabbit",
+      "publisher": "PDSA",
+      "title": "Rabbit body language",
+      "url": "https://www.pdsa.org.uk/pet-help-and-advice/looking-after-your-pet/rabbits/rabbit-body-language",
+      "type": "Ветеринарное просвещение",
+      "summary": "Расслабленное тело и прыжки рассматривают отдельно от напряжённой позы, укрывания и попыток уйти. Необъяснимое изменение поведения требует оценки специалистом.",
+      "checked_at": "2026-12-13"
+    }
+  ],
+  "contexts": [
+    {
+      "id": "quiet",
+      "label": "Спокойная обстановка"
+    },
+    {
+      "id": "familiar",
+      "label": "Знакомый человек рядом"
+    },
+    {
+      "id": "noise",
+      "label": "Шум или резкий звук"
+    },
+    {
+      "id": "unfamiliar",
+      "label": "Новое место или незнакомец"
+    },
+    {
+      "id": "handling",
+      "label": "Гладят или берут на руки"
+    },
+    {
+      "id": "play",
+      "label": "Во время игры"
+    },
+    {
+      "id": "rest",
+      "label": "Во время отдыха"
+    }
+  ],
+  "species": [
+    {
+      "id": "cat",
+      "label": "Кошка",
+      "latin": "Felis catus",
+      "description": "Наблюдаем хвост, уши, позу и звуки в одной ситуации.",
+      "signals": [
+        {
+          "id": "cat_purr",
+          "label": "Мурлычет"
+        },
+        {
+          "id": "cat_tail_up",
+          "label": "Хвост поднят"
+        },
+        {
+          "id": "cat_slow_blink",
+          "label": "Медленно моргает"
+        },
+        {
+          "id": "cat_relaxed",
+          "label": "Тело расслаблено"
+        },
+        {
+          "id": "cat_ears_flat",
+          "label": "Уши прижаты"
+        },
+        {
+          "id": "cat_hiss",
+          "label": "Шипит"
+        },
+        {
+          "id": "cat_hide",
+          "label": "Прячется"
+        },
+        {
+          "id": "cat_tense",
+          "label": "Тело напряжено"
+        },
+        {
+          "id": "cat_ears_forward",
+          "label": "Уши направлены вперёд"
+        },
+        {
+          "id": "cat_watch",
+          "label": "Сосредоточенно наблюдает"
+        }
+      ],
+      "examples": [
+        {
+          "title": "Спокойное приветствие",
+          "signals": ["cat_tail_up", "cat_slow_blink", "cat_relaxed"],
+          "contexts": ["quiet", "familiar"],
+          "note": "Пример: кошка подошла к знакомому человеку."
+        },
+        {
+          "title": "Мурлыканье без контекста",
+          "signals": ["cat_purr"],
+          "contexts": [],
+          "note": "Пример: слышно только мурлыканье; поза неизвестна."
+        }
+      ]
+    },
+    {
+      "id": "dog",
+      "label": "Собака",
+      "latin": "Canis lupus familiaris",
+      "description": "Учитываем движения всего тела, а не только хвоста.",
+      "signals": [
+        {
+          "id": "dog_bow",
+          "label": "Игровой поклон"
+        },
+        {
+          "id": "dog_wag",
+          "label": "Виляет хвостом"
+        },
+        {
+          "id": "dog_relaxed",
+          "label": "Двигается свободно"
+        },
+        {
+          "id": "dog_stiff",
+          "label": "Тело жёсткое, застыло"
+        },
+        {
+          "id": "dog_tucked",
+          "label": "Хвост поджат"
+        },
+        {
+          "id": "dog_lip_lick",
+          "label": "Облизывает губы без еды"
+        },
+        {
+          "id": "dog_yawn",
+          "label": "Зевает"
+        },
+        {
+          "id": "dog_growl",
+          "label": "Рычит"
+        },
+        {
+          "id": "dog_alert_ears",
+          "label": "Уши насторожены"
+        },
+        {
+          "id": "dog_bark",
+          "label": "Лает"
+        }
+      ],
+      "examples": [
+        {
+          "title": "Приглашение к игре",
+          "signals": ["dog_bow", "dog_relaxed", "dog_wag"],
+          "contexts": ["play", "familiar"],
+          "note": "Пример: передняя часть тела опущена, движения свободные."
+        },
+        {
+          "title": "Только виляние хвостом",
+          "signals": ["dog_wag"],
+          "contexts": [],
+          "note": "Пример: других признаков пока не удалось заметить."
+        }
+      ]
+    },
+    {
+      "id": "rabbit",
+      "label": "Кролик",
+      "latin": "Oryctolagus cuniculus",
+      "description": "Смотрим на напряжение тела и возможность спокойно уйти.",
+      "signals": [
+        {
+          "id": "rabbit_binky",
+          "label": "Прыгает с поворотом в воздухе"
+        },
+        {
+          "id": "rabbit_flop",
+          "label": "Расслабленно ложится на бок"
+        },
+        {
+          "id": "rabbit_relaxed",
+          "label": "Тело расслаблено"
+        },
+        {
+          "id": "rabbit_thump",
+          "label": "Топает задними лапами"
+        },
+        {
+          "id": "rabbit_hide",
+          "label": "Прячется"
+        },
+        {
+          "id": "rabbit_tense",
+          "label": "Тело напряжено"
+        },
+        {
+          "id": "rabbit_ears_flat",
+          "label": "Уши прижаты к спине"
+        },
+        {
+          "id": "rabbit_boxing",
+          "label": "Поднимает передние лапы, «боксирует»"
+        },
+        {
+          "id": "rabbit_away",
+          "label": "Отворачивается и уходит"
+        }
+      ],
+      "examples": [
+        {
+          "title": "Прыжки на свободной прогулке",
+          "signals": ["rabbit_binky", "rabbit_relaxed"],
+          "contexts": ["quiet", "play"],
+          "note": "Пример: свободно двигается и подпрыгивает с поворотом."
+        },
+        {
+          "title": "Топот без других наблюдений",
+          "signals": ["rabbit_thump"],
+          "contexts": [],
+          "note": "Пример: заметен топот, но причина и поза неизвестны."
+        }
+      ]
+    }
+  ],
+  "rules": [
+    {
+      "id": "cat_contact",
+      "species": "cat",
+      "title": "Комфорт и готовность к контакту",
+      "meaning": "Возможно, рядом спокойно и можно продолжать ненавязчивое общение.",
+      "support": {
+        "cat_purr": 1,
+        "cat_tail_up": 2,
+        "cat_slow_blink": 3,
+        "cat_relaxed": 2
+      },
+      "against": ["cat_hiss", "cat_ears_flat", "cat_tense", "cat_hide"],
+      "contexts": ["quiet", "familiar"],
+      "source_ids": ["cats-protection", "pdsa-cat"],
+      "limitation": "Мурлыканье само по себе не подтверждает комфорт. Открытый живот не является согласием на прикосновение.",
+      "scope": "Домашнее животное, наблюдение без провоцирования реакции. Признаки должны относиться к одному эпизоду."
+    },
+    {
+      "id": "cat_space",
+      "species": "cat",
+      "title": "Дискомфорт и потребность в дистанции",
+      "meaning": "Возможно, сейчас нужно меньше контакта и больше пространства.",
+      "support": {
+        "cat_purr": 1,
+        "cat_hiss": 3,
+        "cat_ears_flat": 3,
+        "cat_hide": 2,
+        "cat_tense": 2
+      },
+      "against": ["cat_relaxed", "cat_slow_blink"],
+      "contexts": ["unfamiliar", "noise", "handling"],
+      "source_ids": ["cats-protection", "pdsa-cat"],
+      "limitation": "Причину дискомфорта по этой позе определить нельзя; она не заменяет оценку здоровья.",
+      "scope": "Домашнее животное, наблюдение без провоцирования реакции. Признаки должны относиться к одному эпизоду."
+    },
+    {
+      "id": "cat_attention",
+      "species": "cat",
+      "title": "Внимание к окружению или запрос внимания",
+      "meaning": "Возможно, что-то заинтересовало или привлекло внимание.",
+      "support": {
+        "cat_purr": 1,
+        "cat_tail_up": 1,
+        "cat_ears_forward": 2,
+        "cat_watch": 2
+      },
+      "against": ["cat_hiss", "cat_hide"],
+      "contexts": ["familiar"],
+      "source_ids": ["cats-protection"],
+      "limitation": "Направленные вперёд уши встречаются и при спокойствии. Нужны остальные движения и ситуация.",
+      "scope": "Домашнее животное, наблюдение без провоцирования реакции. Признаки должны относиться к одному эпизоду."
+    },
+    {
+      "id": "dog_play",
+      "species": "dog",
+      "title": "Дружелюбное приглашение к игре",
+      "meaning": "Возможно, хочется продолжить взаимодействие в игровом темпе.",
+      "support": {
+        "dog_bow": 3,
+        "dog_relaxed": 2,
+        "dog_wag": 1
+      },
+      "against": ["dog_stiff", "dog_tucked"],
+      "contexts": ["play", "familiar"],
+      "source_ids": ["dogs-trust", "battersea-dog"],
+      "limitation": "Поклон также бывает способом снизить напряжение; виляние хвостом не гарантирует дружелюбие.",
+      "scope": "Домашнее животное, наблюдение без провоцирования реакции. Признаки должны относиться к одному эпизоду."
+    },
+    {
+      "id": "dog_space",
+      "species": "dog",
+      "title": "Неуверенность и желание увеличить дистанцию",
+      "meaning": "Возможно, ситуация некомфортна и стоит дать больше пространства.",
+      "support": {
+        "dog_lip_lick": 2,
+        "dog_yawn": 1,
+        "dog_tucked": 3,
+        "dog_stiff": 3,
+        "dog_growl": 2
+      },
+      "against": ["dog_relaxed", "dog_bow"],
+      "contexts": ["unfamiliar", "noise", "handling"],
+      "source_ids": ["dogs-trust", "battersea-dog"],
+      "limitation": "Зевок бывает от усталости, облизывание — рядом с едой. Вводится именно отсутствие еды, но это не доказывает стресс.",
+      "scope": "Домашнее животное, наблюдение без провоцирования реакции. Признаки должны относиться к одному эпизоду."
+    },
+    {
+      "id": "dog_arousal",
+      "species": "dog",
+      "title": "Повышенное возбуждение или настороженность",
+      "meaning": "Возможно, внимание и активность повышены; знак эмоции пока неясен.",
+      "support": {
+        "dog_wag": 1,
+        "dog_stiff": 2,
+        "dog_alert_ears": 2,
+        "dog_bark": 1
+      },
+      "against": ["dog_relaxed"],
+      "contexts": ["unfamiliar", "noise", "play"],
+      "source_ids": ["dogs-trust"],
+      "limitation": "Лай и виляние бывают в разных состояниях. Нельзя считать их признаком агрессии или радости без остальных данных.",
+      "scope": "Домашнее животное, наблюдение без провоцирования реакции. Признаки должны относиться к одному эпизоду."
+    },
+    {
+      "id": "rabbit_comfort",
+      "species": "rabbit",
+      "title": "Положительное состояние и свободная активность",
+      "meaning": "Возможно, сейчас достаточно спокойно для движения и отдыха.",
+      "support": {
+        "rabbit_binky": 3,
+        "rabbit_flop": 3,
+        "rabbit_relaxed": 2
+      },
+      "against": ["rabbit_tense", "rabbit_hide", "rabbit_thump"],
+      "contexts": ["quiet", "play", "rest"],
+      "source_ids": ["rspca-rabbit", "pdsa-rabbit"],
+      "limitation": "Прыжок оценивается вместе с позой и ситуацией; простая неподвижность не равна расслаблению.",
+      "scope": "Домашнее животное, наблюдение без провоцирования реакции. Признаки должны относиться к одному эпизоду."
+    },
+    {
+      "id": "rabbit_alarm",
+      "species": "rabbit",
+      "title": "Тревога или настороженность",
+      "meaning": "Возможно, что-то насторожило и хочется оказаться в укрытии.",
+      "support": {
+        "rabbit_thump": 2,
+        "rabbit_hide": 3,
+        "rabbit_tense": 3,
+        "rabbit_ears_flat": 2
+      },
+      "against": ["rabbit_binky", "rabbit_relaxed", "rabbit_flop"],
+      "contexts": ["noise", "unfamiliar"],
+      "source_ids": ["rspca-rabbit", "pdsa-rabbit"],
+      "limitation": "Топот бывает и при фрустрации. Для вислоухого кролика положение ушей менее информативно.",
+      "scope": "Домашнее животное, наблюдение без провоцирования реакции. Признаки должны относиться к одному эпизоду."
+    },
+    {
+      "id": "rabbit_space",
+      "species": "rabbit",
+      "title": "Фрустрация и потребность в пространстве",
+      "meaning": "Возможно, взаимодействие сейчас нежелательно.",
+      "support": {
+        "rabbit_thump": 2,
+        "rabbit_boxing": 3,
+        "rabbit_ears_flat": 2,
+        "rabbit_away": 2,
+        "rabbit_tense": 1
+      },
+      "against": ["rabbit_binky", "rabbit_flop", "rabbit_relaxed"],
+      "contexts": ["handling", "unfamiliar"],
+      "source_ids": ["rspca-rabbit", "pdsa-rabbit"],
+      "limitation": "Фрустрация и страх могут проявляться похоже; один топот не позволяет их различить.",
+      "scope": "Домашнее животное, наблюдение без провоцирования реакции. Признаки должны относиться к одному эпизоду."
+    }
+  ],
+  "contradictions": [
+    ["cat_relaxed", "cat_tense"],
+    ["dog_relaxed", "dog_stiff"],
+    ["rabbit_relaxed", "rabbit_tense"]
+  ]
+}

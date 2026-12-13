@@ -26,7 +26,7 @@ def create_app() -> FastAPI:
 
     @app.get("/api/health")
     def health() -> dict[str, str]:
-        return {"status": "ok", "stage": "scaffold"}
+        return {"status": "ok", "stage": "ready"}
 
     return app
 
