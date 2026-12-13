@@ -17,9 +17,10 @@
     "build": "npm run build --workspace=@portfolio/web",
     "preview": "npm run preview --workspace=@portfolio/web",
     "typecheck": "tsc --noEmit",
+    "test:frontend": "node --experimental-strip-types --test tests/frontend/*.test.mjs",
     "format": "prettier --write .",
     "format:check": "prettier --check .",
-    "check": "npm run typecheck && npm run format:check && npm run build"
+    "check": "npm run typecheck && npm run test:frontend && npm run format:check && npm run build"
   },
   "dependencies": {
     "react": "19.3.1",

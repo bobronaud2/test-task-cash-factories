@@ -4,6 +4,7 @@ import { MissingPage } from '@portfolio/ui';
 import {
   api,
   errorText,
+  loadWorkspace,
   type Attempt,
   type Materials,
   type Topic,
@@ -30,7 +31,7 @@ function Workshop() {
 
   useEffect(() => {
     let active = true;
-    api<Workspace>('/workspace')
+    loadWorkspace()
       .then((data) => {
         if (active) setWorkspace(data);
       })

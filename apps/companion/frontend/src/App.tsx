@@ -1,7 +1,14 @@
 import { useEffect, useState } from 'react';
 import { Link, Route, Routes } from 'react-router-dom';
 import { MissingPage } from '@portfolio/ui';
-import { api, errorText, type Article, type News, type State } from './api';
+import {
+  api,
+  errorText,
+  startSession,
+  type Article,
+  type News,
+  type State,
+} from './api';
 import {
   Adaptation,
   Life,
@@ -27,7 +34,7 @@ function Companion() {
   const [article, setArticle] = useState<Article | null>(null);
   useEffect(() => {
     let active = true;
-    api<State>('/session', 'POST')
+    startSession()
       .then((s) => {
         if (active) setState(s);
       })

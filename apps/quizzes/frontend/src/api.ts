@@ -92,6 +92,14 @@ const stages: Record<string, string> = {
   playing: 'Прохождение',
 };
 
+let workspaceRequest: Promise<Workspace> | undefined;
+export function loadWorkspace(): Promise<Workspace> {
+  workspaceRequest ??= api<Workspace>('/workspace').finally(() => {
+    workspaceRequest = undefined;
+  });
+  return workspaceRequest;
+}
+
 export async function api<T>(
   path: string,
   method = 'GET',

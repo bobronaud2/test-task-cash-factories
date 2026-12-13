@@ -4,6 +4,7 @@ import { MissingPage } from '@portfolio/ui';
 import {
   api,
   errorText,
+  loadWorkspace,
   statusLabels,
   type Action,
   type Adaptation,
@@ -34,7 +35,7 @@ function Animals() {
   const [notice, setNotice] = useState('');
   useEffect(() => {
     let active = true;
-    Promise.all([api<Knowledge>('/knowledge'), api<Workspace>('/workspace')])
+    Promise.all([api<Knowledge>('/knowledge'), loadWorkspace()])
       .then(([k, w]) => {
         if (active) {
           setKb(k);

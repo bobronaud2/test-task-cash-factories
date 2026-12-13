@@ -201,6 +201,14 @@ export function cents(value: string): number {
   return result;
 }
 export const rubles = (value: number) => (value / 100).toFixed(2);
+let workspaceRequest: Promise<State> | undefined;
+export function loadWorkspace(): Promise<State> {
+  workspaceRequest ??= api<State>('/workspace').finally(() => {
+    workspaceRequest = undefined;
+  });
+  return workspaceRequest;
+}
+
 export async function api<T>(
   path: string,
   method = 'GET',

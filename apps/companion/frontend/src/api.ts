@@ -99,6 +99,14 @@ export interface News {
     error: string | null;
   };
 }
+let sessionRequest: Promise<State> | undefined;
+export function startSession(): Promise<State> {
+  sessionRequest ??= api<State>('/session', 'POST').finally(() => {
+    sessionRequest = undefined;
+  });
+  return sessionRequest;
+}
+
 export async function api<T>(
   path: string,
   method = 'GET',

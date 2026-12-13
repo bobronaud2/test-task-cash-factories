@@ -5,6 +5,7 @@ import {
   api,
   cents,
   errorText,
+  loadWorkspace,
   money,
   type Action,
   type Perform,
@@ -33,7 +34,7 @@ function Retail() {
   const [name, setName] = useState('Уголок на набережной');
   useEffect(() => {
     let active = true;
-    void api<State>('/workspace')
+    void loadWorkspace()
       .then((s) => {
         if (active) {
           setState(s);

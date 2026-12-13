@@ -140,6 +140,28 @@ class CompanionTests(unittest.IsolatedAsyncioTestCase):
         self.assertEqual(state["events"], before["events"])
         self.assertEqual(state["mood"], before["mood"])
 
+    async def test_topic_feedback_saturation_and_replacement(self):
+        messages = []
+        for _ in range(6):
+            state = await self.send("Расскажи о книгах.")
+            messages.append(state["messages"][-1]["id"])
+        for index, message_id in enumerate(messages):
+            response = await self.client.put(
+                f"/api/companion/messages/{message_id}/feedback",
+                json={"style": "neutral", "topic_vote": 1 if index < 5 else -1},
+            )
+            self.assertEqual(response.status_code, 200)
+        self.assertEqual(response.json()["adaptation"]["weights"]["books"], 3)
+
+        response = await self.client.put(
+            f"/api/companion/messages/{messages[0]}/feedback",
+            json={"style": "neutral", "topic_vote": -1},
+        )
+        self.assertEqual(response.status_code, 200)
+        self.assertEqual(response.json()["adaptation"]["weights"]["books"], 2)
+        self.assertEqual((await self.state())["adaptation"]["weights"]["books"], 2)
+        self.assertEqual(response.json()["adaptation"]["feedback_count"], 6)
+
     async def test_idempotent_send_and_conflict(self):
         first = await self.send("Привет!", "unique-key123")
         repeated = await self.send("Привет!", "unique-key123")

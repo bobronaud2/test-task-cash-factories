@@ -85,7 +85,8 @@ def adaptation(db, profile) -> dict:
     initiative = clamp(2 + proactive - quiet, 1, 3)
     weights = {topic: 0 for topic in TOPICS}
     for row in rows:
-        weights[row["topic"]] = clamp(weights[row["topic"]] + row["topic_vote"], -3, 3)
+        weights[row["topic"]] += row["topic_vote"]
+    weights = {topic: clamp(value, -3, 3) for topic, value in weights.items()}
     recent = db.execute(
         """SELECT topic,count(*) AS total FROM messages
         WHERE profile_id=? AND role='user'
